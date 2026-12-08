@@ -1,0 +1,31 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: testing-pr4
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 12 items
+
+tests/test_promo.py::test_student_code_takes_ten_percent_off_200 PASSED  [  8%]
+tests/test_promo.py::test_sale50_on_40_does_not_go_below_zero PASSED     [ 16%]
+tests/test_promo.py::test_sale50_on_exactly_50_gives_zero PASSED         [ 25%]
+tests/test_promo.py::test_sale50_on_200_subtracts_fifty PASSED           [ 33%]
+tests/test_promo.py::test_empty_code_keeps_price PASSED                  [ 41%]
+tests/test_promo.py::test_none_code_keeps_price PASSED                   [ 50%]
+tests/test_promo.py::test_unknown_code_is_rejected PASSED                [ 58%]
+tests/test_promo.py::test_negative_price_is_rejected PASSED              [ 66%]
+tests/test_promo.py::test_student_discount_is_rounded_to_kopecks PASSED  [ 75%]
+tests/test_promo.py::test_code_in_lower_case_with_spaces_still_works PASSED [ 83%]
+tests/test_promo.py::test_zero_price_stays_zero_with_student[0] PASSED   [ 91%]
+tests/test_promo.py::test_zero_price_stays_zero_with_student[0.0] PASSED [100%]
+
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name       Stmts   Miss  Cover   Missing
+----------------------------------------
+promo.py      14      0   100%
+----------------------------------------
+TOTAL         14      0   100%
+============================= 12 passed in 0.11s ==============================
